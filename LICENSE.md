@@ -1,4 +1,4 @@
-
+Enhance your Golden Frog VyprVPN experience with new Golden Frog VyprVPN Service | multi-protocol-support + custom-configurations, the #1 service. Includes multi-protocol-support
 
 
 
